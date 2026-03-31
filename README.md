@@ -42,4 +42,3 @@ This project uses the modern Vaadin Spring Boot setup pattern with:
 - `vaadin-bom`
 - `vaadin-maven-plugin`
 
-You can also generate similar projects through Vaadin Start and then drop these views into that scaffold.
