@@ -1,80 +1,44 @@
-# My Application README
+# Meaningful Miles - Vaadin Starter Project
 
-- [ ] TODO Replace or update this README with instructions relevant to your application
+This is a starter Vaadin + Spring Boot project for **Meaningful Miles**, an accessible travel planning prototype.
 
-## Project Structure
+## What is included
 
-This project has the following structure:
+- A **home page** with a vacation-style hero section and a short introduction
+- A left-side navigation with tabs for:
+  - Home
+  - Hotels
+  - Flights
+  - Vehicles
+- A **Hotels** page with sample hotel cards
+- A **traveler profile selector** that changes each hotel's accessibility score
+- Placeholder **Flights** and **Vehicles** views for later expansion
 
-```
-src
-├── main/java
-│   └── [application package]
-│       ├── base
-│       │   └── ui
-│       │       ├── ViewToolbar.java
-│       │       └── MainLayout.java
-│       ├── examplefeature
-│       │   ├── ui
-│       │   │   └── TaskListView.java
-│       │   ├── Task.java
-│       │   ├── TaskRepository.java
-│       │   └── TaskService.java                
-│       └── Application.java     
-├── main/resources
-│   ├── META-INF
-│   │   └── resources
-│   │       └── styles.css
-│   └── application.properties 
-└── test/java
-    └── [application package]
-        └── examplefeature
-           └── TaskServiceTest.java                 
-```
+## Suggested next edits
 
-The main entry point into the application is `Application.java`. This class contains the `main()` method that starts up 
-the Spring Boot application.
+- Replace the sample hotel records in `HotelService.java`
+- Add user accounts and save profile preferences
+- Connect scores to more detailed accessibility categories
+- Add real images or branded graphics later
 
-The project follows a *feature-based package structure*, organizing code by *functional units* rather than traditional 
-architectural layers. It includes two feature packages: `base` and `examplefeature`.
+## Run locally
 
-* The `base` package contains classes meant for reuse across different features, either through composition or 
-  inheritance. You can use them as-is, tweak them to your needs, or remove them.
-* The `examplefeature` package is an example feature package that demonstrates the structure. It represents a 
-  *self-contained unit of functionality*, including UI components, business logic, data access, and an integration test.
-  Once you create your own features, *you'll remove this package*.
-
-
-## Starting in Development Mode
-
-To start the application in development mode, import it into your IDE and run the `Application` class. 
-You can also start the application from the command line by running: 
+Make sure you have **Java 21** and **Maven** installed.
 
 ```bash
-./mvnw
+mvn spring-boot:run
 ```
 
-## Building for Production
+Then open:
 
-To build the application in production mode, run:
-
-```bash
-./mvnw package
+```text
+http://localhost:8080
 ```
 
-To build a Docker image, run:
+## Important note
 
-```bash
-docker build -t my-application:latest .
-```
+This project uses the modern Vaadin Spring Boot setup pattern with:
+- `vaadin-spring-boot-starter`
+- `vaadin-bom`
+- `vaadin-maven-plugin`
 
-If you use commercial components, pass the license key as a build secret:
-
-```bash
-docker build --secret id=proKey,src=$HOME/.vaadin/proKey .
-```
-
-## Next Steps
-
-The [Building Apps](https://vaadin.com/docs/v25/building-apps) guides contain hands-on advice for adding features to 
-your application.
